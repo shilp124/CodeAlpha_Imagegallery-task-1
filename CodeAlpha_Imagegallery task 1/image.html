@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Responsive Image Gallery</h1>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="city">City</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/1015/600/400" alt="">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://th.bing.com/th/id/OIP.mJgZ6RI1oDbRtv3JSr0t8QHaFj?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        </div>
+
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/1039/600/400" alt="">
+        </div>
+
+        <div class="gallery-item city">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.jevFbdvNIf4Ki074Y9sLJQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://picsum.photos/id/1062/600/400" alt="">
+        </div>
+
+        <div class="gallery-item city ">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.U1mSC6rULR0cGzNJqeXVugHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox">
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <img class="lightbox-img" src="" alt="">
+
+        <button class="next">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
